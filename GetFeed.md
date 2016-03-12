@@ -1,13 +1,12 @@
 Post to /api/feed/
 
-## getmainfeed
+## /getmainfeed
 
 Gets all the feeds subscribed by the user
 
 ### Parameters
 
 * `username`
-* `feedtype` as `all`
 
 ### Returns
 
@@ -27,6 +26,6 @@ Gets all the feeds subscribed by the user
 
 
 
-## getfeed
+## /getfeed
 
 Gets a feed from the subscription id
