@@ -1,6 +1,6 @@
 # Register new user
 
-## /api/register
+Post to `/api/register`
 
 ### Parameters
 
