@@ -9,3 +9,9 @@ Adds a new sub
 
 * requires authentication
 * pass all subscription links as input, that is replaced
+
+
+## deletesubscription
+
+* deletes a subscription
+* requires authentication
