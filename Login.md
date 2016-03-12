@@ -15,7 +15,7 @@ Post to `/api/login`
 "firstname": STR,
 "lastname": STR,
 "email": STR,
-"feeds": [
+"subscriptions": [
  {
   "name": STR,
   "links": [
