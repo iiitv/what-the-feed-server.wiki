@@ -11,10 +11,11 @@ Post to `/api/register`
 * `email`
 
 ### Returns
-```json
+```js
 {
     "status": INT,
-    "error": STR
+    "id": INT,
+    "message": STR // present in case of error
 }
 ```
 Note : `status` for no error is `200`.
