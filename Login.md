@@ -14,7 +14,7 @@ Post to `/api/login`
 "id": INT,
 "firstname": STR,
 "lastname": STR,
-"email: STR,
+"email": STR,
 "feeds": [
  {
   "name": STR,
