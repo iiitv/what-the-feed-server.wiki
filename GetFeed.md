@@ -15,6 +15,7 @@ Gets all the feeds subscribed by the user
 "feeds": [
     {
         "pid": INT,
+        "subsid": INT,
         "network": STR,
         "content": STR,
         "imgurl": STR,
