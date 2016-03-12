@@ -12,6 +12,9 @@ Post to `/api/login`
 ```json
 "username": STR,
 "id": INT,
+"firstname": STR,
+"lastname": STR,
+"email: STR,
 "feeds": [
  {
   "name": STR,
