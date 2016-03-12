@@ -10,7 +10,6 @@ Post to `/api/login`
 #### Returns
 
 ```json
-{
 "username": STR,
 "id": INT,
 "feeds": [
