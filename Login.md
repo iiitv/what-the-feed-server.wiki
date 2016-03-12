@@ -4,12 +4,13 @@ Post to `/api/login`
 
 #### Parameters
 
-* username as `username`
-* password as `password`
+* `username`
+* `password`
 
 #### Returns
 
 ```json
+"success": "true" or "false",
 "username": STR,
 "id": INT,
 "firstname": STR,
