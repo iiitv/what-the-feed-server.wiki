@@ -4,8 +4,8 @@ Post to `/api/login`
 
 #### Parameters
 
-* username or email
-* passwordhash
+* username as `username`
+* password as `password`
 
 #### Returns
 
