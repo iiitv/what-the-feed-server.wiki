@@ -2,10 +2,30 @@
 
 Post to `/api/login`
 
-Parameters
+#### Parameters
 
 * username or email
 * passwordhash
+
+#### Returns
+
+```json
+{
+"username": STR,
+"id": INT,
+"feeds": [
+ {
+  "name": STR,
+  "services": [
+   {
+    "link": STR,
+    "pid": INT,
+    "service": STR
+   },
+  ]
+ },
+]
+```
 
 
 ## Register
