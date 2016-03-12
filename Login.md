@@ -16,7 +16,7 @@ Post to `/api/login`
 "feeds": [
  {
   "name": STR,
-  "services": [
+  "links": [
    {
     "link": STR,
     "pid": INT,
