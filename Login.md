@@ -17,6 +17,7 @@ Post to `/api/login`
 "email": STR,
 "subscriptions": [
  {
+  "subsid": INT,
   "searchparam": STR,
   "links": [
    {
