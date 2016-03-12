@@ -1,6 +1,6 @@
 Post to /api/feed/
 
-## setsubscription
+## addsubscription
 
 Adds a new sub 
 
