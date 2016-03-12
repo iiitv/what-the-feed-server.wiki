@@ -17,13 +17,12 @@ Post to `/api/login`
 "email": STR,
 "subscriptions": [
  {
-  "name": STR,
+  "searchparam": STR,
   "links": [
    {
     "link": STR,
     "pid": INT,
-    "service": STR,
-    "name": STR
+    "refine": STR
    },
   ]
  },
