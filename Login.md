@@ -22,7 +22,8 @@ Post to `/api/login`
    {
     "link": STR,
     "pid": INT,
-    "service": STR
+    "service": STR,
+    "name": STR
    },
   ]
  },
