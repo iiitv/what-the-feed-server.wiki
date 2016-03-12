@@ -16,11 +16,11 @@ Gets all the feeds subscribed by the user
 "feeds": [
     {
         "pid": INT,
-        "src": STR,
+        "network": STR,
         "content": STR,
         "imgurl": STR,
         "url": STR,
-        "pubtime": STR
+        "time": STR
     },
 ]
 ```
