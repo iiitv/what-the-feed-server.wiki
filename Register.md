@@ -17,3 +17,4 @@ Post to `/api/register`
     "error": STR
 }
 ```
+Note : `status` for no error is `200`.
