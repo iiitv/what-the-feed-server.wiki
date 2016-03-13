@@ -23,9 +23,9 @@ Post to `/api/login`
             "searchparam": STR,
             "links": [
                 {
-                    "link": STR,
+                    "url": STR,
                     "pid": INT,
-                    "refine": STR
+                    "name": STR
                 },
               ]
         },
