@@ -6,7 +6,7 @@ Gets all the feeds subscribed by the user
 
 ### Parameters
 
-* `username`
+* `id`
 
 ### Returns
 
@@ -29,4 +29,4 @@ Gets all the feeds subscribed by the user
 
 ## /getfeed
 
-Gets a feed from the subscription id
+Gets a feed from the subscription id (subsid)
