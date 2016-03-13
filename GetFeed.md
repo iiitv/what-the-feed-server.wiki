@@ -20,7 +20,8 @@ Gets all the feeds subscribed by the user
         "content": STR,
         "imgurl": STR,
         "url": STR,
-        "time": STR
+        "time": STR,
+        "name": STR
     },
 ]
 ```
