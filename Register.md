@@ -13,9 +13,9 @@ Post to `/api/register`
 ### Returns
 ```js
 {
-    "status": INT,
+    "code": INT,
     "id": INT,
     "message": STR // present in case of error
 }
 ```
-Note : `status` for no error is `200`.
+Note : `code` for no error is `200`.
