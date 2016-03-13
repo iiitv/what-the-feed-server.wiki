@@ -20,4 +20,10 @@ Post to /api/feed/
 
 #### NOTES
 
-* requires authentication means you have to send both userid and password in the POST request.
+* requires authentication means you have to send both userid (id) and password (password) in the POST request.
+```
+{
+  'id': INT,
+  'password': STR
+}
+```
