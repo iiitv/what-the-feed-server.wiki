@@ -11,7 +11,7 @@ Post to `/api/login`
 
 ```json
 {
-    "status": INT,
+    "code": INT,
     "username": STR,
     "id": INT,
     "firstname": STR,
@@ -25,25 +25,13 @@ Post to `/api/login`
                 {
                     "url": STR,
                     "pid": INT,
-                    "name": STR
+                    "name": STR,
+                    "network": STR
                 },
               ]
         },
     ]
 }
 ```
-
-
-## Register
-
-Post to `/api/register`
-
-Parameters
-
-* username
-* passwordhash
-* email
-* firstname (opt)
-* lastname (opt)
 
 
