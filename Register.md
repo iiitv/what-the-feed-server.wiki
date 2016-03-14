@@ -6,8 +6,8 @@ Post to `/api/register`
 
 * `username` (Requested username by user)
 * `password`
-* `fname`
-* `lname`
+* `firstname`
+* `lastname`
 * `email`
 
 ### Returns
