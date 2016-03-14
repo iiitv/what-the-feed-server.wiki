@@ -1,24 +1,40 @@
 Post to /api/feed/
 
-## addsubscription
+## /addsubscription
 
 * Adds a new sub 
 * requires auth
+* Parameters - `searchparam`
 
 
-## changesubscription
+## /changesubscription
 
 * requires authentication
+* allows you to delete links from a subscription
 * pass all subscription links as input, that is replaced
 
+#### Parameters
 
-## deletesubscription
+* `subsid` - Subscription ID
+* `pids` - List of all remaining pid's after deletion from the client side
+```
+{
+    'id': INT,
+    'password': STR,
+    'subsid': INT,
+    'pids': [INT, INT, INT, INT]
+}
+```
+
+
+## /deletesubscription
 
 * deletes a subscription
 * requires authentication
+* parameters - `subsid`
 
 
-#### NOTES
+### NOTES
 
 * requires authentication means you have to send both userid (id) and password (password) in the POST request.
 ```
