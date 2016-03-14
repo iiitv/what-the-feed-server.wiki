@@ -6,12 +6,12 @@ Gets all the feeds subscribed by the user
 
 ### Parameters
 
-* `id`
+* `id` - The user id
 
 ### Returns
 
 ```json
-"id": INT,
+"code": INT,
 "feeds": [
     {
         "pid": INT,
@@ -31,3 +31,11 @@ Gets all the feeds subscribed by the user
 ## /getfeed
 
 Gets a feed from the subscription id (subsid)
+
+### Parameters
+
+* `subsid` - The subscription ID
+
+### Returns
+
+* Same as `getmainfeed`
